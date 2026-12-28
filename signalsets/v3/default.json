@@ -166,6 +166,10 @@
   "signals": [
     {"id": "EUP_CHG_TIME_LEFT", "path": "Battery", "fmt": { "len": 8, "max": 635, "mul": 5, "nullmax": 635, "unit": "minutes" }, "name": "Estimated charging time remaining"}
   ]},
+{ "hdr": "765", "rax": "7CF", "dbg": true, "cmd": {"22": "1DEC"}, "freq": 30,
+  "signals": [
+    {"id": "EUP_221DEC_RAW", "path": "ECU", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw reply 221DEC, byte 1"}
+  ]},
 { "hdr": "765", "rax": "7CF", "dbg": true, "cmd": {"22": "1DED"}, "freq": 120,
   "signals": [
     {"id": "EUP_LV_AUTO_CHG", "path": "Battery", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Low voltage automatic charging mode code"}
