@@ -284,7 +284,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1167"}, "freq": 1,
   "signals": [
-    {"id": "EUP_BATT_CHG_I", "path": "Battery", "fmt": { "len": 16, "max": 511.984375, "min": -512, "div": 64, "sign": true, "unit": "amps" }, "name": "Battery charge current, motor electronics"}
+    {"id": "EUP_BATT_CHG_I", "path": "Battery", "fmt": { "len": 16, "max": 511.9844, "min": -512, "div": 64, "sign": true, "unit": "amps" }, "name": "Battery charge current, motor electronics"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1169"}, "freq": 5,
   "signals": [
@@ -292,7 +292,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "116B"}, "freq": 1,
   "signals": [
-    {"id": "EUP_BATT_PACK_V", "path": "Battery", "fmt": { "len": 16, "max": 2047.96875, "div": 32, "unit": "volts" }, "name": "Battery voltage, motor electronics", "suggestedMetric": "tractionBatteryVoltage"}
+    {"id": "EUP_BATT_PACK_V", "path": "Battery", "fmt": { "len": 16, "max": 2047.9688, "div": 32, "unit": "volts" }, "name": "Battery voltage, motor electronics", "suggestedMetric": "tractionBatteryVoltage"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "116F"}, "freq": 5,
   "signals": [
@@ -316,23 +316,23 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1505"}, "freq": 1,
   "signals": [
-    {"id": "EUP_DISCHG_I_MAX", "path": "Battery", "fmt": { "len": 16, "max": 2047.96875, "div": 32, "unit": "amps" }, "name": "Maximum discharge current"}
+    {"id": "EUP_DISCHG_I_MAX", "path": "Battery", "fmt": { "len": 16, "max": 2047.9688, "div": 32, "unit": "amps" }, "name": "Maximum discharge current"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "150A"}, "freq": 120,
   "signals": [
-    {"id": "EUP_BATT_V_MAX", "path": "Battery", "fmt": { "len": 16, "max": 2047.96875, "div": 32, "unit": "volts" }, "name": "HV battery voltage, upper limit"}
+    {"id": "EUP_BATT_V_MAX", "path": "Battery", "fmt": { "len": 16, "max": 2047.9688, "div": 32, "unit": "volts" }, "name": "HV battery voltage, upper limit"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "150B"}, "freq": 120,
   "signals": [
-    {"id": "EUP_BATT_V_MIN", "path": "Battery", "fmt": { "len": 16, "max": 2047.96875, "div": 32, "unit": "volts" }, "name": "HV battery voltage, lower limit"}
+    {"id": "EUP_BATT_V_MIN", "path": "Battery", "fmt": { "len": 16, "max": 2047.9688, "div": 32, "unit": "volts" }, "name": "HV battery voltage, lower limit"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1603"}, "freq": 1,
   "signals": [
-    {"id": "EUP_COMPRESSOR_I", "path": "Climate", "fmt": { "len": 16, "max": 2047.96875, "div": 32, "unit": "amps" }, "name": "Compressor load current"}
+    {"id": "EUP_COMPRESSOR_I", "path": "Climate", "fmt": { "len": 16, "max": 2047.9688, "div": 32, "unit": "amps" }, "name": "Compressor load current"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1607"}, "freq": 1,
   "signals": [
-    {"id": "EUP_CHG_I_TARGET", "path": "Battery", "fmt": { "len": 16, "max": 1023.96875, "min": -1024, "div": 32, "sign": true, "unit": "amps" }, "name": "HV charge current target"}
+    {"id": "EUP_CHG_I_TARGET", "path": "Battery", "fmt": { "len": 16, "max": 1023.9688, "min": -1024, "div": 32, "sign": true, "unit": "amps" }, "name": "HV charge current target"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1611"}, "freq": 5,
   "signals": [
@@ -393,8 +393,8 @@
   ]},
 { "hdr": "7E5", "dbg": true, "cmd": {"22": "1E0F"}, "freq": 1,
   "signals": [
-    {"id": "EUP_HVBAT_T_MIN",    "path": "Battery", "fmt": {           "len": 16, "max": 511.984375, "min": -512, "div": 64, "sign": true, "unit": "celsius" }, "name": "HV battery temperature, minimum"},
-    {"id": "EUP_HVBAT_T_MIN_NO", "path": "Battery", "fmt": {"bix": 24, "len": 8,  "max": 255,                                              "unit": "scalar"  }, "name": "HV battery coldest sensor"}
+    {"id": "EUP_HVBAT_T_MIN",    "path": "Battery", "fmt": {           "len": 16, "max": 511.9844, "min": -512, "div": 64, "sign": true, "unit": "celsius" }, "name": "HV battery temperature, minimum"},
+    {"id": "EUP_HVBAT_T_MIN_NO", "path": "Battery", "fmt": {"bix": 24, "len": 8,  "max": 255,                                            "unit": "scalar"  }, "name": "HV battery coldest sensor"}
   ]},
 { "hdr": "7E5", "dbg": true, "cmd": {"22": "1E17"}, "freq": 5,
   "signals": [
@@ -967,7 +967,7 @@
   ]},
 { "hdr": "7E5", "rax": "7ED", "dbg": true, "cmd": {"22": "74BB"}, "freq": 300,
   "signals": [
-    {"id": "EUP_HV_INTERLOCK_DET_I", "path": "Battery", "fmt": { "len": 16, "max": 63.9990234375, "div": 1024, "unit": "milliamps" }, "name": "HV interlock detector current"}
+    {"id": "EUP_HV_INTERLOCK_DET_I", "path": "Battery", "fmt": { "len": 16, "max": 63.9991, "div": 1024, "unit": "milliamps" }, "name": "HV interlock detector current"}
   ]},
 { "hdr": "7E6", "dbg": true, "cmd": {"22": "0308"}, "freq": 0.25,
   "signals": [
